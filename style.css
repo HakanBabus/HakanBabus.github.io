@@ -737,6 +737,25 @@ body:hover #cursor-spotlight {
   --card-accent: rgba(53, 230, 255, 0.82);
 }
 
+.compact-card.rebrise-card {
+  background:
+    radial-gradient(circle at 100% 0, rgba(245, 158, 11, 0.16), transparent 48%),
+    linear-gradient(145deg, rgba(32, 24, 17, 0.94), rgba(10, 11, 18, 0.8));
+  border-color: rgba(245, 158, 11, 0.22);
+  --card-accent: rgba(245, 158, 11, 0.75);
+}
+
+.rebrise-years, .rebrise-domain {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+}
+
+.rebrise-domain {
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 10px;
+}
+
 .compact-card::before {
   content: "";
   position: absolute;
