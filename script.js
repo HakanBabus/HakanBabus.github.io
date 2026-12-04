@@ -40,6 +40,7 @@ const translations = {
     projects_tag: "Çalışmalarım",
     projects_title: "Projeler",
 
+    desc_quickgrab: "1000+ site için yt-dlp ve FFmpeg destekli modern Windows masaüstü video ve ses indirici.",
     desc_agentmaxxing: "Ana context'i temiz tutan, açık LUNA worker packet'ları ve doğrulanabilir handoff'lar kullanan hafif Codex orkestrasyon skill'i.",
     desc_cutloc: "Hızlı masaüstü kurgu için geliştirilmiş React ve FFmpeg tabanlı yerel video düzenleyici.",
     modelcheck_badge: "3B Görüntüleyici",
@@ -103,6 +104,7 @@ const translations = {
     projects_tag: "Work",
     projects_title: "Projects",
 
+    desc_quickgrab: "Modern Windows desktop video & audio downloader for 1000+ sites powered by yt-dlp & FFmpeg.",
     desc_agentmaxxing: "Lightweight Codex orchestration skill that keeps the main context clean with explicit LUNA worker packets and verifiable handoffs.",
     desc_cutloc: "Experimental local-first video editor built with React, Fastify, and FFmpeg for desktop workflows.",
     modelcheck_badge: "3D Viewer",
