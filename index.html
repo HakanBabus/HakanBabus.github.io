@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=4.1">
+  <link rel="stylesheet" href="style.css?v=4.2">
 </head>
 <body>
   <!-- Ambient Backdrops -->
@@ -33,6 +33,7 @@
       <div class="nav-links">
         <a href="#about" class="nav-link" data-i18n="nav_about">Hakkımda</a>
         <a href="#projects" class="nav-link" data-i18n="nav_projects">Projeler</a>
+        <a href="#dayvellum" class="nav-link" data-i18n="nav_dayvellum">Dayvellum</a>
         <a href="#stack" class="nav-link" data-i18n="nav_stack">Teknolojiler</a>
         <a href="#contact" class="nav-link" data-i18n="nav_contact">İletişim</a>
       </div>
@@ -291,6 +292,52 @@
       </div>
     </section>
 
+    <!-- Dayvellum Showcase -->
+    <section id="dayvellum" class="section dv-section">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="dv_tag">Öne Çıkan Proje</span>
+        <h2 class="section-title">Dayvellum</h2>
+      </div>
+
+      <div class="dv-card">
+        <div class="dv-main">
+          <div class="dv-badges">
+            <span class="compact-badge dv-badge" data-i18n="dv_badge">Android · Flutter</span>
+            <span class="dv-status" data-i18n="dv_status">Geliştirme sürümü</span>
+          </div>
+          <h3 class="dv-lead" data-i18n="dv_lead">Yerel kayıt kullanan defter ve çizim uygulaması.</h3>
+          <p class="dv-text" data-i18n="dv_text">Yatay geniş sayfa veya ayrı dikey yapraklar seçilebilir; çizim, fotoğraf, metin ve katmanlar aynı editörde çalışır. Tüm defterler cihazda saklanır, taşınabilir <code>.dayvellum</code> yedeğiyle dışarı alınır.</p>
+          <div class="compact-tags">
+            <span>Flutter</span>
+            <span>Dart</span>
+            <span>Android</span>
+            <span>Local-First</span>
+          </div>
+        </div>
+
+        <ul class="dv-features">
+          <li>
+            <h4 data-i18n="dv_f1_t">Folio çizim motoru</h4>
+            <p data-i18n="dv_f1_d">Kare başına yalnız görünen karoları çizen özel motor; sayfa kalabalıklaşsa da akıcılık korunur.</p>
+          </li>
+          <li>
+            <h4 data-i18n="dv_f2_t">Sekiz kalem ucu</h4>
+            <p data-i18n="dv_f2_d">Kalem, silgi, neon, şekil düzeltme, damlalık ve kalem hissine göre ayarlanan basınç desteği.</p>
+          </li>
+          <li>
+            <h4 data-i18n="dv_f3_t">Katmanlar ve nesneler</h4>
+            <p data-i18n="dv_f3_d">Fotoğraf, metin ve kontrol listeleri; gruplama, maske, kırpma ve geri al/yinele.</p>
+          </li>
+          <li>
+            <h4 data-i18n="dv_f4_t">Kitap gibi okuma</h4>
+            <p data-i18n="dv_f4_d">Defterler rafta durur, sayfalar 3B kitap olarak açılır ve çevrilir. Açık/koyu tema, TR/EN dil.</p>
+          </li>
+        </ul>
+
+        <p class="dv-note" data-i18n="dv_note">Hedef cihaz: Galaxy Tab S9 FE (16:10). Web yalnızca önizlemedir; gerçek cihaz ve kalem kabulü sürüyor.</p>
+      </div>
+    </section>
+
     <!-- Technologies Section -->
     <section id="stack" class="section">
       <div class="section-header">
@@ -393,6 +440,7 @@
   <nav class="mobile-nav" aria-label="Hızlı gezinme">
     <a href="#hero" aria-label="Ana sayfa">⌂</a>
     <a href="#projects" aria-label="Projeler">⌘</a>
+    <a href="#dayvellum" aria-label="Dayvellum">✎</a>
     <a href="#stack" aria-label="Teknolojiler">◈</a>
     <a href="#contact" aria-label="İletişim">✉</a>
   </nav>

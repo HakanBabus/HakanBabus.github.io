@@ -1430,3 +1430,88 @@ body:hover #cursor-spotlight {
     background: rgba(255, 255, 255, 0.1);
   }
 }
+
+/* ==========================================================================
+   Dayvellum Showcase
+   ========================================================================== */
+.dv-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 28px 40px;
+  padding: 34px;
+  border: 1px solid rgba(214, 170, 120, 0.22);
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(circle at 0 0, rgba(214, 170, 120, 0.14), transparent 46%),
+    linear-gradient(145deg, rgba(34, 25, 19, 0.94), rgba(10, 11, 18, 0.8));
+  transition: var(--transition-smooth);
+}
+
+.dv-card:hover { border-color: rgba(214, 170, 120, 0.4); }
+
+.dv-badges { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+
+.dv-badge { color: #e3bd8f; border-color: rgba(214, 170, 120, 0.35); }
+
+.dv-status {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+}
+
+.dv-lead {
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.025em;
+  margin-bottom: 14px;
+}
+
+.dv-text {
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+}
+
+.dv-text code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  color: #e3bd8f;
+}
+
+.dv-features {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.dv-features li {
+  padding: 14px 16px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.dv-features h4 { font-size: 0.9rem; font-weight: 700; margin-bottom: 6px; }
+
+.dv-features p { font-size: 0.8rem; line-height: 1.55; color: var(--text-secondary); }
+
+.dv-note {
+  grid-column: 1 / -1;
+  padding-top: 18px;
+  border-top: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 900px) {
+  .dv-card { grid-template-columns: 1fr; padding: 24px; }
+}
+
+@media (max-width: 560px) {
+  .dv-features { grid-template-columns: 1fr; }
+}
